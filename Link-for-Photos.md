@@ -1,1 +1,0 @@
-fotorama.io/set-up/
